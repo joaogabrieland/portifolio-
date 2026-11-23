@@ -535,5 +535,27 @@
     "slots_estrategia": [
       "fmt-evento"
     ]
+  },
+  {
+    "id": "lorena-lofi-01",
+    "cliente": "Dra. Lorena Visentainer",
+    "empresa": "Instituto Lorena",
+    "nicho": "Médicos",
+    "categoria": "Reels",
+    "tipo": "lofi",
+    "canal": "fundador",
+    "orientacao": "vertical",
+    "titulo": "Lo-fi · micropigmentação",
+    "drive_id": null,
+    "video": "videos/web/lorena-lofi-01.mp4",
+    "thumb": "videos/lorena-lofi-01-thumb.jpg",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "tese-fundador",
+      "fmt-lofi",
+      "case-lorena"
+    ]
   }
 ]

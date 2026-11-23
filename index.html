@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/site.css?v=4" />
+  <link rel="stylesheet" href="css/site.css?v=5" />
   <style>
     .theme-light { --muted: #77726c; }
     .theme-light .tag { color: #77726c; }
@@ -165,9 +165,11 @@
     .hero-img figcaption { position: absolute; left: 14px; bottom: 12px; color: #fff; font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; }
 
     /* videos ao longo da pagina */
-    .slots { display: grid; gap: 16px; margin-top: 44px; }
-    .slots-3 { grid-template-columns: repeat(3, minmax(0, 220px)); }
-    .slots-2 { grid-template-columns: repeat(2, minmax(0, 220px)); }
+    .slots { display: flex; flex-wrap: wrap; gap: 16px 20px; margin-top: 44px; }
+    .slot [data-slot] { display: flex; gap: 10px; }
+    .slot .card { width: 200px; margin: 0; }
+    .fmt [data-slot] { display: flex; gap: 8px; }
+    .fmt [data-slot] .card { flex: 1 1 0; min-width: 0; }
     .slot small { display: block; font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; margin-bottom: 10px; }
     .theme-light .card-title { color: #121212; }
     .insight .num small { font-size: .3em; letter-spacing: 0; color: #121212; vertical-align: middle; }
@@ -208,7 +210,8 @@
       .hero-s { grid-template-columns: 1fr; gap: 28px; padding-top: 92px; padding-bottom: 56px; }
       .hero-img { order: -1; }
       .hero-img img { aspect-ratio: 4 / 3; }
-      .slots-3, .slots-2 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .slots { gap: 14px 10px; }
+      .slot .card { width: calc((100vw - 2 * var(--gutter) - 10px) / 2); }
       .case-insight { grid-template-columns: 1fr; gap: 10px; }
       .destaque-in { grid-template-columns: 1fr; }
       .destaque [data-slot] { max-width: 240px; }
@@ -539,8 +542,8 @@
     <a href="https://instagram.com/andreusssi">Instagram</a>
   </footer>
 
-  <script src="js/animations.js?v=4"></script>
-  <script src="js/cases.js?v=4"></script>
+  <script src="js/animations.js?v=5"></script>
+  <script src="js/cases.js?v=5"></script>
   <script>
     (function () {
       // virar cartao De -> Para com toque

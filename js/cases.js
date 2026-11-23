@@ -49,6 +49,8 @@
     box.className = "modal-box " + c.orientacao;
     box.innerHTML = c.imagem
       ? '<img src="' + esc(src(c.imagem)) + '" alt="' + esc(c.titulo || "") + '">'
+      : c.video
+      ? '<video src="' + esc(src(c.video)) + '" controls autoplay playsinline preload="metadata"></video>'
       : '<iframe src="https://drive.google.com/file/d/' + encodeURIComponent(c.drive_id) +
         '/preview" allow="autoplay; fullscreen" allowfullscreen title="Vídeo"></iframe>';
     titulo.textContent = [c.cliente, c.titulo].filter(Boolean).join(" — ") || c.categoria;
