@@ -3,148 +3,548 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>João Andreussi — Audiovisual e Estratégia</title>
-  <meta name="description" content="Produção audiovisual que gera resultado e estratégia de posicionamento para fundadores e suas empresas." />
+  <title>João Andreussi — Estratégia e audiovisual</title>
+  <meta name="description" content="Founder-led growth: posicionamento e crescimento para fundadores e suas empresas." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="videos/hero-joao-900.jpg" />
-  <link rel="stylesheet" href="css/site.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css?v=3" />
   <style>
-    html, body { height: 100%; }
-    body { background: var(--ink); overflow: hidden; }
-    .top {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 10; pointer-events: none;
-      display: flex; flex-direction: column; align-items: center; gap: 6px;
-      padding: 22px var(--gutter); text-align: center; color: #fff; mix-blend-mode: difference;
+    .theme-light { --muted: #77726c; }
+    .theme-light .tag { color: #77726c; }
+    .lead { color: #5e5a55; }
+    .accent { color: var(--accent); }
+    .gray { color: #9a958e; }
+    .rule { border: 0; border-top: 1px solid var(--line-light); margin: 0 var(--gutter); }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+
+    /* hero */
+    .s-hero { min-height: 86svh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 140px; padding-bottom: 72px; }
+    .s-hero h1 { font-size: clamp(2.4rem, 7vw, 6.2rem); font-weight: 200; line-height: .98; letter-spacing: -.03em; max-width: 14ch; margin-bottom: 26px; }
+    .s-hero .lead { margin-bottom: 34px; }
+
+    /* tese */
+    .tese { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: center; }
+    .duo { display: grid; grid-template-columns: 1fr 96px 1fr; align-items: center; }
+    .circ { aspect-ratio: 1; border-radius: 50%; border: 1.5px solid #121212; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 14%; }
+    .circ.emp { border-color: var(--accent); }
+    .circ b { font-size: clamp(.95rem, 1.6vw, 1.15rem); font-weight: 500; line-height: 1.2; margin-bottom: 6px; }
+    .circ i { font-style: normal; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: #77726c; margin-bottom: 10px; }
+    .circ span { font-size: .78rem; color: #5e5a55; line-height: 1.45; }
+    .collab { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .collab svg { width: 96px; height: 70px; }
+    .collab small { font-size: .6rem; letter-spacing: .18em; font-weight: 500; }
+    .duo.is-in .circ { animation: cresce 1s var(--ease) 1.5s both; }
+    @keyframes cresce { 50% { transform: scale(1.06); } to { transform: scale(1.03); } }
+    .tese p { font-size: clamp(1.05rem, 1.7vw, 1.3rem); line-height: 1.6; font-weight: 300; }
+    .tese p strong { font-weight: 500; }
+
+    /* metodo */
+    .metodo-wrap { position: relative; margin-top: 48px; padding-top: 34px; }
+    .metodo { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+    .rail { position: absolute; left: 0; right: 0; top: 0; height: 1.5px; background: #121212; }
+    .metodo li { position: relative; }
+    .metodo li::before { content: ""; position: absolute; top: -40px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--paper); border: 1.5px solid #121212; }
+    .metodo li:last-child::before { background: var(--accent); border-color: var(--accent); }
+    .metodo em { font-style: normal; font-size: .62rem; letter-spacing: .14em; color: #77726c; display: block; margin-bottom: 8px; }
+    .metodo b { display: block; font-size: 1.05rem; font-weight: 500; margin-bottom: 6px; }
+    .metodo span { font-size: .8rem; color: #5e5a55; line-height: 1.5; }
+
+    /* insight */
+    .insight { text-align: center; }
+    .insight .num { font-size: clamp(5rem, 18vw, 13rem); font-weight: 200; line-height: .9; letter-spacing: -.04em; color: var(--accent); }
+    .insight .q { font-size: clamp(1.2rem, 2.4vw, 1.9rem); font-weight: 300; max-width: 22ch; margin: 18px auto 34px; line-height: 1.3; }
+    .insight .chain { display: inline-flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; font-size: .9rem; color: #5e5a55; }
+    .insight .chain b { font-size: 1.8rem; font-weight: 300; color: #121212; margin-right: 6px; }
+
+    /* de -> para */
+    .flips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
+    .flip { cursor: pointer; min-height: 150px; }
+    .flip-inner { height: 100%; min-height: 150px; }
+    .flip-face { height: 100%; min-height: 150px; padding: 22px; border: 1px solid var(--line-light); display: flex; flex-direction: column; justify-content: space-between; background: var(--paper); }
+    .flip-back { background: #121212; color: var(--paper); border-color: #121212; }
+    .flip-face small { font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; color: #9a958e; }
+    .flip-back small { color: var(--accent); }
+    .flip-face b { font-size: clamp(1.15rem, 2vw, 1.5rem); font-weight: 300; line-height: 1.15; }
+    .support { margin-top: 26px; font-size: 1rem; color: #5e5a55; }
+
+    /* arquitetura */
+    .arq { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; margin-top: 40px; }
+    .donut { position: relative; }
+    .donut svg { width: 100%; height: auto; transform: rotate(-90deg); }
+    .donut .c { fill: none; stroke-width: 26; }
+    .donut .lbl { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .donut .lbl b { font-size: 2.4rem; font-weight: 200; color: var(--accent); line-height: 1; }
+    .donut .lbl span { font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; margin-top: 6px; }
+    .legend { list-style: none; display: flex; gap: 22px; margin-top: 22px; justify-content: center; flex-wrap: wrap; }
+    .legend li { font-size: .74rem; display: flex; align-items: center; gap: 8px; }
+    .legend i { width: 10px; height: 10px; display: inline-block; }
+    .bars { list-style: none; }
+    .bars li { display: grid; grid-template-columns: 190px 1fr 46px; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line-light); font-size: .86rem; }
+    .bars .track { height: 8px; background: rgba(18,18,18,.07); }
+    .bars .fill { height: 100%; background: var(--accent); }
+    .bars .v { text-align: right; font-weight: 500; }
+    .arq-note { margin-top: 22px; font-size: .86rem; color: #5e5a55; line-height: 1.6; }
+
+    /* formatos */
+    .formatos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 40px; align-items: start; }
+    .fmt { border-top: 1.5px solid #121212; padding-top: 16px; }
+    .fmt b { display: block; font-size: 1.05rem; font-weight: 500; margin-bottom: 6px; }
+    .fmt p { font-size: .8rem; color: #5e5a55; line-height: 1.5; margin-bottom: 14px; }
+    .fmt .card { max-width: 180px; }
+    .fmt .card-title { color: #121212; }
+    .repertorio { margin-top: 48px; }
+    .repertorio h3 { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 400; color: #77726c; margin-bottom: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tags span { font-size: .78rem; padding: 7px 12px; border: 1px solid var(--line-light); }
+
+    /* distribuicao */
+    .dist { display: grid; grid-template-columns: 1fr 70px 1.2fr 70px 1fr; align-items: center; margin-top: 44px; }
+    .dist .col { display: flex; flex-direction: column; gap: 10px; }
+    .box { border: 1px solid var(--line-light); padding: 16px 18px; font-size: .9rem; background: var(--paper); }
+    .box.main { background: #121212; color: var(--paper); border-color: #121212; text-align: center; }
+    .box small { display: block; font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: #9a958e; margin-bottom: 4px; }
+    .arrow svg { width: 70px; height: 24px; display: block; }
+    .arrow .dr { stroke: #121212; stroke-width: 1.5; fill: none; }
+
+    /* cases */
+    .case-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 44px; }
+    .case-head .h2 small { display: block; font-size: .9rem; font-weight: 300; letter-spacing: 0; color: #5e5a55; margin-top: 12px; }
+    .quote { font-size: clamp(1.15rem, 2vw, 1.55rem); font-weight: 300; line-height: 1.35; border-left: 2px solid var(--accent); padding-left: 18px; }
+    .case-text { font-size: .95rem; color: #5e5a55; line-height: 1.65; margin-bottom: 18px; }
+    .results { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .res { border: 1px solid var(--line-light); padding: 26px; }
+    .res h4 { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 400; color: #77726c; margin-bottom: 22px; }
+    .row { display: grid; grid-template-columns: 74px 1fr 92px; gap: 12px; align-items: center; margin-bottom: 12px; font-size: .8rem; }
+    .row .track { height: 14px; }
+    .row .fill { height: 100%; }
+    .row.antes .fill { background: #c9c4bc; }
+    .row.depois .fill { background: var(--accent); }
+    .row .n { text-align: right; font-size: 1.15rem; font-weight: 300; }
+    .mult { font-size: clamp(2.6rem, 5vw, 3.8rem); font-weight: 200; color: var(--accent); line-height: 1; margin: 18px 0 10px; }
+    .ctrl { font-size: .86rem; color: #5e5a55; line-height: 1.5; }
+    .nota { font-size: .72rem; color: #77726c; margin-top: 16px; }
+    .pecas { display: flex; gap: 24px; align-items: flex-start; margin-top: 30px; flex-wrap: wrap; }
+    .pecas [data-slot] { display: flex; gap: 12px; flex-wrap: wrap; }
+    .pecas .card { width: 150px; margin: 0; }
+    .pecas .card-title { color: #121212; }
+    .pecas .tags { flex: 1; min-width: 240px; align-self: center; }
+    .stats-g { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .st { border-top: 1.5px solid #121212; padding-top: 14px; }
+    .st b { display: block; font-size: clamp(1.5rem, 2.8vw, 2.3rem); font-weight: 200; letter-spacing: -.02em; line-height: 1.05; }
+    .st b.accent { color: var(--accent); }
+    .st span { display: block; font-size: .74rem; color: #5e5a55; margin-top: 6px; line-height: 1.4; }
+    .destaque { margin-top: 28px; border: 1px solid var(--line-light); padding: 24px 26px; }
+    .destaque h4 { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 400; color: #77726c; margin-bottom: 18px; }
+    .destaque .stats-g { grid-template-columns: repeat(5, 1fr); }
+
+    /* compliance */
+    .checks { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+    .checks li { display: flex; gap: 14px; align-items: flex-start; font-size: .95rem; line-height: 1.45; border-top: 1px solid var(--line-light); padding-top: 18px; }
+    .checks svg { width: 26px; height: 26px; flex: none; }
+    .checks .dr { stroke: var(--accent); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* cta */
+    .cta { text-align: center; padding-top: 120px; padding-bottom: 120px; border-top: 1px solid var(--line-light); }
+    .cta .h2 { margin-bottom: 18px; }
+    .cta .lead { margin: 0 auto 34px; }
+    .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 28px var(--gutter); border-top: 1px solid var(--line-light); }
+    footer p, footer a { font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; text-decoration: none; }
+
+
+    /* hero com a foto */
+    .hero-s { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: end; min-height: auto; padding-top: 130px; padding-bottom: 72px; }
+    .hero-s h1 { font-size: clamp(2.4rem, 6vw, 5.4rem); font-weight: 200; line-height: .98; letter-spacing: -.03em; max-width: 14ch; margin-bottom: 26px; }
+    .hero-s .lead { margin-bottom: 34px; }
+    .hero-cta { display: flex; gap: 10px; flex-wrap: wrap; }
+    .hero-img { position: relative; margin: 0; }
+    .hero-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% 40%; }
+    .hero-img figcaption { position: absolute; left: 14px; bottom: 12px; color: #fff; font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; }
+
+    /* videos ao longo da pagina */
+    .slots { display: grid; gap: 16px; margin-top: 44px; }
+    .slots-3 { grid-template-columns: repeat(3, minmax(0, 220px)); }
+    .slots-2 { grid-template-columns: repeat(2, minmax(0, 220px)); }
+    .slot small { display: block; font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; margin-bottom: 10px; }
+    .theme-light .card-title { color: #121212; }
+    .insight .num small { font-size: .3em; letter-spacing: 0; color: #121212; vertical-align: middle; }
+    .case-insight { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; margin-bottom: 28px; padding: 24px 26px; border: 1px solid var(--line-light); }
+    .case-insight .num { font-size: clamp(3rem, 7vw, 5rem); font-weight: 200; color: var(--accent); line-height: 1; letter-spacing: -.03em; }
+    .case-insight p { font-size: 1rem; line-height: 1.6; color: #5e5a55; max-width: 560px; }
+
+    /* bloco do portfolio */
+    .port-block { background: var(--ink); color: #fff; padding: 110px var(--gutter); }
+    .port-block .tag { color: var(--muted); }
+    .pb-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; flex-wrap: wrap; margin-bottom: 36px; }
+    .pb-head .h2 { max-width: 18ch; }
+    .pb-btn { padding: 20px 34px; font-size: .7rem; }
+    .port-block .btn-solid { background: #fff; color: #000; }
+    .port-block .btn-solid:hover { background: #d6d6d6; }
+    .mosaic { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+    .mosaic .card { margin: 0; }
+    .mosaic .card-title { color: #fff; }
+    .rail-v { display: none; }
+    @media (max-width: 980px) {
+      .tese, .arq, .case-head { grid-template-columns: 1fr; gap: 36px; }
+      .mosaic { grid-template-columns: repeat(3, 1fr); }
+      .duo { max-width: 620px; margin: 0 auto; width: 100%; }
+      .metodo-wrap { padding-top: 0; }
+      .metodo { grid-template-columns: 1fr 1fr; padding-left: 30px; gap: 26px 28px; }
+      .rail { display: none; }
+      .rail-v { display: block; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 1.5px; background: #121212; }
+      .metodo li::before { top: 4px; left: -30px; }
+      .metodo li:nth-child(even)::before { display: none; }
+      .flips { grid-template-columns: repeat(2, 1fr); }
+      .formatos { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+      .stats-g, .destaque .stats-g { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
+      .results { grid-template-columns: 1fr; }
+      .checks { grid-template-columns: 1fr; }
+      .arq .donut { max-width: 260px; margin: 0 auto; }
     }
-    .top .logo { pointer-events: auto; }
-    .top p { font-size: .72rem; letter-spacing: .08em; opacity: .85; }
-
-    .split { display: flex; height: 100vh; height: 100svh; overflow: hidden; }
-    .half {
-      position: relative; flex: 1 1 0; min-width: 0; overflow: hidden;
-      display: flex; align-items: flex-end; text-decoration: none;
-      transition: flex-grow .5s var(--ease);
-    }
-    .half::after {
-      content: ""; position: absolute; inset: 0; background: #000; opacity: 0;
-      transition: opacity .4s var(--ease); pointer-events: none;
-    }
-    .half-in { position: relative; z-index: 2; padding: 0 clamp(24px, 5vw, 64px) clamp(36px, 8vh, 80px); max-width: 560px; }
-    .kicker { display: block; font-size: .64rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 400; margin-bottom: 14px; opacity: .8; }
-    .half h2 { font-size: clamp(1.7rem, 3.6vw, 3rem); font-weight: 200; line-height: 1.05; letter-spacing: -.02em; margin-bottom: 14px; }
-    .half p { font-size: .95rem; line-height: 1.6; margin-bottom: 26px; max-width: 380px; }
-
-    .half--video { color: #fff; background: #000; }
-    .half--video .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 30%; }
-    .half--video .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,8,8,.55) 0%, rgba(8,8,8,.35) 45%, rgba(8,8,8,.85) 100%); }
-    .half--video p { color: rgba(255,255,255,.75); }
-
-    .half--strategy { color: #121212; background: var(--paper); }
-    .half--strategy p { color: #5e5a55; }
-    .half--strategy .grid {
-      position: absolute; inset: 0; opacity: .5;
-      background-image: linear-gradient(rgba(18,18,18,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(18,18,18,.07) 1px, transparent 1px);
-      background-size: 48px 48px;
-    }
-    .half--strategy .mark { position: absolute; right: clamp(24px, 5vw, 64px); top: 22%; width: min(34vw, 260px); opacity: .9; }
-    .half--strategy .btn { background: #121212; color: var(--paper); }
-    .half--video .btn { background: #fff; color: #000; }
-
-    /* entrada: metades deslizam das bordas, textos sobem em seguida (transicao, sem keyframes) */
-    .half { transition: flex-grow .5s var(--ease), transform .6s var(--ease); }
-    .half-in > * { transition: opacity .6s var(--ease), transform .6s var(--ease); }
-    .half-in > :nth-child(1) { transition-delay: .5s; }
-    .half-in > :nth-child(2) { transition-delay: .6s; }
-    .half-in > :nth-child(3) { transition-delay: .7s; }
-    .half-in > :nth-child(4) { transition-delay: .8s; }
-    .pre .half--video { transform: translateX(-100%); }
-    .pre .half--strategy { transform: translateX(100%); }
-    .pre .half-in > * { opacity: 0; transform: translateY(18px); }
-
-    /* hover (desktop): 60/40 e a outra escurece */
-    @media (hover: hover) and (min-width: 761px) {
-      .split:not(.chosen):hover .half:hover { flex-grow: 1.5; }
-      .split:not(.chosen):hover .half:not(:hover)::after { opacity: .35; }
-    }
-    /* clique: a escolhida ocupa a tela inteira */
-    .split.chosen .half { flex-grow: 0.0001; }
-    .split.chosen .half.is-chosen { flex-grow: 1; }
-    .split.chosen .half-in { opacity: 0; transition: opacity .25s; }
-
     @media (max-width: 760px) {
-      .split { flex-direction: column; }
-      .half-in { padding: 0 24px 28px; }
-      .half h2 { font-size: 1.6rem; margin-bottom: 8px; }
-      .half p { font-size: .86rem; margin-bottom: 16px; }
-      .half .btn { padding: 13px 22px; }
-      .half--strategy .mark { width: 120px; top: 14%; }
-      .pre .half--video { transform: translateY(-100%); }
-      .pre .half--strategy { transform: translateY(100%); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .half, .half-in > * { transition: none !important; }
+      .hero-s { grid-template-columns: 1fr; gap: 28px; padding-top: 92px; padding-bottom: 56px; }
+      .hero-img { order: -1; }
+      .hero-img img { aspect-ratio: 4 / 3; }
+      .slots-3, .slots-2 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .case-insight { grid-template-columns: 1fr; gap: 10px; }
+      .port-block { padding: 80px var(--gutter); }
+      .pb-btn { width: 100%; }
+      .duo { grid-template-columns: 1fr; justify-items: center; gap: 6px; }
+      .circ { width: min(72vw, 280px); }
+      .collab { flex-direction: row; gap: 10px; height: 104px; }
+      .collab svg { transform: rotate(90deg); width: 96px; height: 70px; }
+      .metodo { grid-template-columns: 1fr; gap: 24px; }
+      .metodo li:nth-child(even)::before { display: block; }
+      .dist { grid-template-columns: 1fr; gap: 8px; }
+      .arrow { justify-self: center; height: 78px; display: flex; align-items: center; }
+      .arrow svg { transform: rotate(90deg); }
+      .bars li { grid-template-columns: 1fr 46px; }
+      .bars .track { grid-column: 1 / -1; grid-row: 2; }
+      .row { grid-template-columns: 60px 1fr 80px; }
+      .cta { padding-top: 88px; padding-bottom: 88px; }
     }
   </style>
-  <noscript><style>.pre .half, .pre .half-in > * { transform: none !important; opacity: 1 !important; }</style></noscript>
 </head>
-<body>
-  <header class="top">
+<body class="theme-light">
+  <nav class="nav">
     <a class="logo" href="./">João<span>.</span>Andreussi</a>
-    <p>O que você procura?</p>
+    <ul class="nav-links">
+      <li class="opt"><a href="#metodo">Método</a></li>
+      <li class="opt"><a href="#cases">Cases</a></li>
+      <li class="opt"><a href="#contato">Contato</a></li>
+      <li><a class="switch" href="audiovisual/">Portfólio de vídeos</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. Hero: posicionamento + a pessoa -->
+  <header class="section hero-s wrap">
+    <div class="hero-txt">
+      <span class="tag" data-anim="fade-up">Estratégia e audiovisual · Founder-led growth</span>
+      <h1 data-anim="fade-up" data-delay="100">O fundador é o canal mais forte que a empresa tem.</h1>
+      <p class="lead" data-anim="fade-up" data-delay="250">Posicionamento e crescimento para fundadores e suas empresas: o perfil do fundador gera confiança, o da empresa converte. E cada vídeo nasce dessa estratégia.</p>
+      <div class="hero-cta" data-anim="fade-up" data-delay="400">
+        <a class="btn btn-solid" href="https://wa.me/5544991389859?text=Vim%20pela%20p%C3%A1gina%20de%20estrat%C3%A9gia">Agendar conversa</a>
+        <a class="btn btn-line" href="#portfolio">Ver vídeos</a>
+      </div>
+    </div>
+    <figure class="hero-img" data-anim="fade-up" data-delay="150">
+      <img src="videos/hero-joao-900.jpg" alt="João Andreussi" fetchpriority="high" />
+      <figcaption>João Andreussi</figcaption>
+    </figure>
   </header>
 
-  <main class="split pre" id="split">
-    <a class="half half--video" href="audiovisual/">
-      <img class="bg" src="videos/hero-joao-900.jpg" alt="" fetchpriority="high" />
-      <div class="shade"></div>
-      <div class="half-in">
-        <span class="kicker">Vídeos cinematográficos</span>
-        <h2>Produção audiovisual que gera resultado</h2>
-        <p>Campanhas, reels, ads e conteúdo para médicos e marcas.</p>
-        <span class="btn">Ver portfólio de vídeos</span>
-      </div>
-    </a>
-    <a class="half half--strategy" href="estrategia/">
-      <div class="grid"></div>
-      <svg class="mark" viewBox="0 0 260 160" aria-hidden="true" fill="none" stroke="#121212" stroke-width="1.4">
-        <circle cx="70" cy="80" r="50" />
-        <circle cx="190" cy="80" r="50" stroke="#C24E2A" />
-        <path d="M122 70 h16 M138 70 l-5 -4 M138 70 l-5 4 M138 90 h-16 M122 90 l5 -4 M122 90 l5 4" />
-      </svg>
-      <div class="half-in">
-        <span class="kicker">Estratégia</span>
-        <h2>Posicionamento e crescimento para fundadores e suas empresas</h2>
-        <p>Founder-led growth: o perfil do fundador gera confiança, o da empresa converte.</p>
-        <span class="btn">Ver estratégia</span>
-      </div>
-    </a>
-  </main>
+  <hr class="rule" />
 
+  <!-- 2. Tese -->
+  <section class="section wrap">
+    <span class="tag">[01] Tese</span>
+    <div class="tese">
+      <div class="duo" data-anim="fade-up">
+        <div class="circ"><b>Perfil do fundador</b><i>Confiança na pessoa</i><span>lo-fi · opinião · bastidor</span></div>
+        <div class="collab" data-anim="draw" data-delay="500">
+          <svg viewBox="0 0 96 70" fill="none" stroke="#121212" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path class="dr" pathLength="100" style="--len:100" d="M8 24 H86 M86 24 l-8 -6 M86 24 l-8 6" />
+            <path class="dr" pathLength="100" style="--len:100;--d:300ms" d="M88 46 H10 M10 46 l8 -6 M10 46 l8 6" stroke="#C24E2A" />
+          </svg>
+          <small>COLLAB</small>
+        </div>
+        <div class="circ emp"><b>Perfil da empresa</b><i>Confiança no negócio</i><span>serviço · equipe · casos · notícia</span></div>
+      </div>
+      <p data-anim="fade-up" data-delay="200">Pessoas confiam em pessoas antes de confiar em marcas. Por isso a estratégia não separa o dono do negócio: <strong>o perfil do fundador gera confiança, o da empresa converte</strong>, e as collabs fazem um alimentar o outro. O fundador não é garoto-propaganda. É o canal mais forte que a empresa tem.</p>
+    </div>
+      <div class="slots slots-3" data-anim="stagger" data-step="140">
+      <div class="slot"><small>No perfil do fundador</small><div data-slot="tese-fundador"></div></div>
+      <div class="slot"><small>Na collab</small><div data-slot="tese-collab"></div></div>
+      <div class="slot"><small>No perfil da empresa</small><div data-slot="tese-empresa"></div></div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 4. Metodo -->
+  <section class="section wrap" id="metodo">
+    <span class="tag">[02] Método</span>
+    <h2 class="h2">Seis etapas, da escuta ao teste.</h2>
+    <div class="metodo-wrap">
+      <span class="rail" data-anim="bar"></span><span class="rail-v" data-anim="bar" data-axis="y"></span>
+      <ol class="metodo" data-anim="stagger" data-step="120">
+      <li><em>01</em><b>Escuta</b><span>Call estruturada com 28 perguntas.</span></li>
+      <li><em>02</em><b>Diagnóstico</b><span>Público, persona, perfil dos últimos 90 dias, concorrência e referências.</span></li>
+      <li><em>03</em><b>Posicionamento</b><span>O que defender e o que nunca dizer.</span></li>
+      <li><em>04</em><b>Arquitetura</b><span>Divisão do perfil e formatos.</span></li>
+      <li><em>05</em><b>Distribuição</b><span>Qual peça vai para qual conta e uso.</span></li>
+      <li><em>06</em><b>Produção e testes</b><span>Headlines pesquisadas, roteiro, gravação, edição e teste.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. Antes da camera -->
+  <section class="section wrap insight">
+    <span class="tag">[03] Antes da câmera</span>
+    <div class="num"><span data-anim="counter" data-to="5">5</span> <small>de</small> 6</div>
+    <p class="q" data-anim="fade-up">etapas da estratégia acontecem antes de gravar.</p>
+    <div class="chain" data-anim="fade-up" data-delay="300">
+      <span>Tudo começa na escuta:</span>
+      <span><b>28</b>perguntas</span>
+      <span class="accent">→</span>
+      <span><b>1</b>insight que guia o resto</span>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 6. De -> Para -->
+  <section class="section wrap">
+    <span class="tag">[04] De → Para</span>
+    <h2 class="h2">O que muda no discurso.</h2>
+    <div class="flips">
+      <div class="flip" data-anim="flip"><div class="flip-inner"><div class="flip-face"><small>De</small><b>Preço</b></div><div class="flip-face flip-back"><small>Para</small><b>Segurança</b></div></div></div>
+      <div class="flip" data-anim="flip" data-delay="250"><div class="flip-inner"><div class="flip-face"><small>De</small><b>Tecnologia</b></div><div class="flip-face flip-back"><small>Para</small><b>Naturalidade</b></div></div></div>
+      <div class="flip" data-anim="flip" data-delay="500"><div class="flip-inner"><div class="flip-face"><small>De</small><b>Storytelling</b></div><div class="flip-face flip-back"><small>Para</small><b>Storydoing</b></div></div></div>
+      <div class="flip" data-anim="flip" data-delay="750"><div class="flip-inner"><div class="flip-face"><small>De</small><b>Clínica "da moda"</b></div><div class="flip-face flip-back"><small>Para</small><b>Instituição de longo prazo</b></div></div></div>
+    </div>
+    <p class="support" data-anim="fade-up">Em vez de dizer que escuta, mostrar a escuta acontecendo.</p>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 7. Arquitetura -->
+  <section class="section wrap">
+    <span class="tag">[05] Arquitetura do perfil</span>
+    <h2 class="h2">Autoridade, conexão e visão.</h2>
+    <div class="arq">
+      <div>
+        <div class="donut" data-anim="draw">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <circle class="c" cx="100" cy="100" r="80" stroke="rgba(18,18,18,.06)" />
+            <circle class="c dr" cx="100" cy="100" r="80" pathLength="100" stroke="#C24E2A" style="--len:70" />
+            <circle class="c dr" cx="100" cy="100" r="80" pathLength="100" stroke="#121212" style="--len:20;--d:900ms" transform="rotate(252 100 100)" />
+            <circle class="c dr" cx="100" cy="100" r="80" pathLength="100" stroke="#b9b3aa" style="--len:10;--d:1200ms" transform="rotate(324 100 100)" />
+          </svg>
+          <div class="lbl"><b>70%</b><span>Autoridade</span></div>
+        </div>
+        <ul class="legend">
+          <li><i style="background:#C24E2A"></i>Autoridade 70%</li>
+          <li><i style="background:#121212"></i>Conexão 20%</li>
+          <li><i style="background:#b9b3aa"></i>Visão 10%</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="bars">
+          <li><span>Conteúdo da especialidade</span><div class="track"><div class="fill" data-anim="bar" data-delay="1400" style="width:100%"></div></div><span class="v">35%</span></li>
+          <li><span>Assunto do momento</span><div class="track"><div class="fill" data-anim="bar" data-delay="1550" style="width:40%"></div></div><span class="v">14%</span></li>
+          <li><span>Dicas práticas</span><div class="track"><div class="fill" data-anim="bar" data-delay="1700" style="width:40%"></div></div><span class="v">14%</span></li>
+          <li><span>Prova / antes e depois</span><div class="track"><div class="fill" data-anim="bar" data-delay="1850" style="width:20%"></div></div><span class="v">7%</span></li>
+        </ul>
+        <p class="arq-note">Exemplo aplicado: em uma clínica, Autoridade é o médico explicando procedimentos; Conexão é o bastidor da rotina; Visão é a clínica como instituição.</p>
+      </div>
+    </div>
+      <div class="slots slots-3" data-anim="stagger" data-step="140">
+      <div class="slot"><small>Autoridade · o médico explicando</small><div data-slot="arq-autoridade"></div></div>
+      <div class="slot"><small>Conexão · o bastidor da rotina</small><div data-slot="arq-conexao"></div></div>
+      <div class="slot"><small>Visão · a clínica como instituição</small><div data-slot="arq-visao"></div></div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 8. Formatos -->
+  <section class="section wrap">
+    <span class="tag">[06] Formatos</span>
+    <h2 class="h2">Cada formato tem um papel.</h2>
+    <div class="formatos" id="formatos" data-anim="stagger">
+      <div class="fmt"><b>Lo-fi</b><p>Gravado pelo próprio fundador. Gera confiança na pessoa.</p><div data-slot="fmt-lofi"></div></div>
+      <div class="fmt"><b>Conteúdo com headline</b><p>Headline pesquisada, roteiro e formato: a especialidade explicada por quem faz.</p><div data-slot="fmt-conteudo"></div></div>
+      <div class="fmt"><b>Depoimento</b><p>Prova: o resultado contado por quem viveu.</p></div>
+      <div class="fmt"><b>Evento</b><p>Vídeo profissional da marca acontecendo.</p><div data-slot="fmt-evento"></div></div>
+      <div class="fmt"><b>Carrossel</b><p>Notícia e assunto do momento. Ex.: Strava × Hyrox.</p></div>
+    </div>
+    <div class="repertorio">
+      <h3>Repertório completo</h3>
+      <div class="tags">
+        <span>Análise de case</span><span>Sim ou não</span><span>Headline para câmera</span><span>Carrossel profissional</span><span>Carrossel lo-fi</span><span>Trend</span><span>Tela dividida</span><span>Mitos e verdades</span><span>Solução × queixa</span><span>Frase lo-fi</span><span>Palestras</span><span>Bastidor pessoal</span><span>Pergunta-headline</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 9. Distribuicao -->
+  <section class="section wrap">
+    <span class="tag">[07] Distribuição</span>
+    <h2 class="h2">Cada peça tem uma conta principal e um motivo para estar nela.</h2>
+    <div class="dist">
+      <div class="col" data-anim="fade-up"><div class="box main"><small style="color:#9a958e">Entrada</small>Peça</div></div>
+      <div class="arrow" data-anim="draw" data-delay="300"><svg viewBox="0 0 70 24" aria-hidden="true"><path class="dr" pathLength="100" style="--len:100" d="M4 12 H64 M64 12 l-7 -5 M64 12 l-7 5" /></svg></div>
+      <div class="col" data-anim="stagger" data-step="120">
+        <div class="box"><small>Conta</small>Perfil do fundador</div>
+        <div class="box"><small>Conta</small>Perfil da empresa</div>
+        <div class="box"><small>Conta</small>Collab</div>
+      </div>
+      <div class="arrow" data-anim="draw" data-delay="700"><svg viewBox="0 0 70 24" aria-hidden="true"><path class="dr" pathLength="100" style="--len:100" d="M4 12 H64 M64 12 l-7 -5 M64 12 l-7 5" /></svg></div>
+      <div class="col" data-anim="stagger" data-step="120">
+        <div class="box"><small>Uso</small>Publicação</div>
+        <div class="box"><small>Uso</small>Reel de teste</div>
+        <div class="box"><small>Uso</small>Ads</div>
+      </div>
+    </div>
+      <div class="slots slots-2" data-anim="stagger" data-step="140">
+      <div class="slot"><small>Peça para Ads</small><div data-slot="dist-ads"></div></div>
+      <div class="slot"><small>Reel de teste</small><div data-slot="dist-reel"></div></div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 10. Case 1 -->
+  <section class="section wrap" id="cases">
+    <span class="tag">[08] Case 1 · Transplante capilar</span>
+    <div class="case-head">
+      <h2 class="h2">Dra. Lorena Visentainer<small>Instituto Lorena</small></h2>
+      <div>
+        <p class="case-text">Founder-led: a médica grava os lo-fi; o perfil do Instituto mostra equipe, atendimento e casos.</p>
+        <p class="quote">A médica gera a confiança; a clínica transforma confiança em agenda.</p>
+      </div>
+    </div>
+    <div class="case-insight">
+      <div class="num" data-anim="counter" data-to="96" data-suffix="%">96%</div>
+      <p data-anim="fade-up">dos pacientes querem, acima de tudo, ser ouvidos. Foi o insight que saiu da escuta e guiou a estratégia: em vez de dizer que escuta, mostrar a escuta acontecendo.</p>
+    </div>
+    <div class="results">
+      <div class="res">
+        <h4>Tráfego pago · interessados por mês · 30 dias</h4>
+        <div class="row antes"><span>Antes</span><div class="track"><div class="fill" data-anim="bar" style="width:12.5%"></div></div><span class="n gray" data-anim="counter" data-to="5">5</span></div>
+        <div class="row depois"><span>Depois</span><div class="track"><div class="fill" data-anim="bar" data-delay="300" style="width:100%"></div></div><span class="n" data-anim="counter" data-to="40" data-delay="300">40</span></div>
+        <div class="mult" data-anim="fade-up" data-delay="1500">8x</div>
+        <p class="ctrl" data-anim="fade-up" data-delay="1800">Mesma verba de tráfego. Só mudou a estratégia dos criativos.</p>
+      </div>
+      <div class="res">
+        <h4>Conteúdo · mesmo assunto · visualizações</h4>
+        <div class="row antes"><span>Equipe interna</span><div class="track"><div class="fill" data-anim="bar" style="width:33.3%"></div></div><span class="n gray" data-anim="counter" data-to="4000">4.000</span></div>
+        <div class="row depois"><span>Estratégia</span><div class="track"><div class="fill" data-anim="bar" data-delay="300" style="width:100%"></div></div><span class="n" data-anim="counter" data-to="12000" data-delay="300">12.000</span></div>
+        <div class="mult" data-anim="fade-up" data-delay="1500">3x</div>
+        <p class="ctrl" data-anim="fade-up" data-delay="1800">Mesmo tema, mesmo perfil. Mudou o gancho, o roteiro e o formato.</p>
+      </div>
+    </div>
+    <p class="nota">Números dos períodos de contrato. Detalhes apresentados na reunião.</p>
+    <div class="pecas">
+      <div data-slot="case-lorena"></div>
+      <div class="tags"><span>Lo-fi</span><span>Depoimento</span><span>Evento</span><span>Ads</span></div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 11. Case 2 -->
+  <section class="section wrap">
+    <span class="tag">[09] Case 2 · CrossFit e Hyrox</span>
+    <div class="case-head">
+      <h2 class="h2">Guto Sordi<small>CF Barracão</small></h2>
+      <div>
+        <p class="case-text">Founder-led: o dono grava lo-fi e entra em collab; o box publica Reels, carrossel de notícia e stories.</p>
+        <p class="quote">O dono vira referência do esporte; o box vira o lugar onde essa referência treina.</p>
+      </div>
+    </div>
+    <div class="stats-g">
+      <div class="st"><b class="accent" data-anim="counter" data-to="1257353">1.257.353</b><span>visualizações em 90 dias</span></div>
+      <div class="st"><b data-anim="counter" data-to="43" data-suffix="%" data-delay="150">43%</b><span>de não seguidores (538.363)</span></div>
+      <div class="st"><b data-anim="counter" data-to="727" data-prefix="+" data-delay="300">+727</b><span>seguidores (total 10.863)</span></div>
+      <div class="st"><b data-anim="counter" data-to="7.4" data-decimals="1" data-suffix=" mil" data-delay="450">7,4 mil</b><span>visitas ao perfil</span></div>
+      <div class="st"><b data-anim="counter" data-to="1" data-suffix=" mil" data-delay="600">1 mil</b><span>cliques no link da bio</span></div>
+    </div>
+    <div class="destaque">
+      <h4>Destaque · carrossel Strava × Hyrox (collab)</h4>
+      <div class="stats-g">
+        <div class="st"><b data-anim="counter" data-to="19103">19.103</b><span>visualizações</span></div>
+        <div class="st"><b data-anim="counter" data-to="10710" data-delay="150">10.710</b><span>contas alcançadas</span></div>
+        <div class="st"><b data-anim="counter" data-to="879" data-delay="300">879</b><span>curtidas</span></div>
+        <div class="st"><b class="accent" data-anim="counter" data-to="431" data-delay="450">431</b><span>compartilhamentos (~4%)</span></div>
+        <div class="st"><b data-anim="counter" data-to="54" data-delay="600">54</b><span>salvamentos</span></div>
+      </div>
+    </div>
+    <p class="nota">Números dos períodos de contrato (25/ago a 22/nov). Detalhes apresentados na reunião.</p>
+    <div class="pecas">
+      <div data-slot="case-barracao"></div>
+      <div class="tags"><span>Lo-fi do Guto</span><span>Reels</span><span>Carrossel de notícia</span><span>Collab</span><span>Evento</span></div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 12. Compliance -->
+  <section class="section wrap">
+    <span class="tag">[10] Rigor e compliance</span>
+    <h2 class="h2">Conteúdo médico precisa ser bom e também estar dentro das regras.</h2>
+    <ul class="checks" data-anim="draw">
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path class="dr" pathLength="100" style="--len:100" d="M5 14 l5 5 L21 7" /></svg><span>15 headlines pesquisadas por peça</span></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path class="dr" pathLength="100" style="--len:100;--d:250ms" d="M5 14 l5 5 L21 7" /></svg><span>Fontes conferidas: Anvisa, FDA, ISHRS</span></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path class="dr" pathLength="100" style="--len:100;--d:500ms" d="M5 14 l5 5 L21 7" /></svg><span>CFM, Meta e LGPD considerados</span></li>
+    </ul>
+  </section>
+
+  <!-- Portfolio de videos -->
+  <section class="port-block theme-dark" id="portfolio">
+    <div class="wrap">
+      <span class="tag">[11] Portfólio de vídeos</span>
+      <div class="pb-head">
+        <h2 class="h2">Campanhas, reels, ads e conteúdo para médicos e marcas.</h2>
+        <a class="btn btn-solid pb-btn" href="audiovisual/">Ver todos os vídeos →</a>
+      </div>
+      <div class="mosaic" data-slot="portfolio" data-anim="stagger" data-step="90"></div>
+    </div>
+  </section>
+
+  <!-- 15. CTA -->
+  <section class="section cta" id="contato">
+    <span class="tag">[12] Contato</span>
+    <h2 class="h2">Vamos desenhar a estratégia<br /><span class="accent">da sua empresa?</span></h2>
+    <p class="lead">Uma conversa para entender o momento do fundador e do negócio.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://wa.me/5544991389859?text=Vim%20pela%20p%C3%A1gina%20de%20estrat%C3%A9gia">Agendar conversa</a>
+      <a class="btn btn-line" href="mailto:joaogabrielsilva154@gmail.com?subject=Estrat%C3%A9gia">Enviar e-mail</a>
+    </div>
+  </section>
+
+  <footer>
+    <a class="logo" href="./">João<span>.</span>Andreussi</a>
+    <p>© 2026 — Todos os direitos reservados.</p>
+    <a href="https://instagram.com/andreusssi">Instagram</a>
+  </footer>
+
+  <script src="js/animations.js?v=3"></script>
+  <script src="js/cases.js?v=3"></script>
   <script>
     (function () {
-      var split = document.getElementById("split");
-      var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      requestAnimationFrame(function () { requestAnimationFrame(function () { split.classList.remove("pre"); }); });
-      split.querySelectorAll(".half").forEach(function (h) {
-        h.addEventListener("click", function (e) {
-          if (reduz || e.metaKey || e.ctrlKey || e.shiftKey) return;
-          e.preventDefault();
-          h.classList.add("is-chosen");
-          split.classList.add("chosen");
-          var url = h.getAttribute("href"), foi = false;
-          var ir = function () { if (!foi) { foi = true; window.location.href = url; } };
-          h.addEventListener("transitionend", function (ev) { if (ev.propertyName === "flex-grow") ir(); });
-          setTimeout(ir, 560);
-        });
+      // virar cartao De -> Para com toque
+      document.querySelectorAll(".flip").forEach(function (f) {
+        f.addEventListener("click", function () { f.classList.toggle("flipped"); });
       });
-      // ao voltar pelo botao "voltar" do navegador, desfaz a expansao
-      window.addEventListener("pageshow", function (e) {
-        if (e.persisted) {
-          split.classList.remove("chosen");
-          split.querySelectorAll(".half").forEach(function (h) { h.classList.remove("is-chosen"); });
-        }
+      Cases.carregar().then(function (lista) {
+        document.querySelectorAll("[data-slot]").forEach(function (alvo) {
+          lista.filter(function (c) { return (c.slots_estrategia || []).indexOf(alvo.dataset.slot) >= 0; })
+               .forEach(function (c) { alvo.appendChild(Cases.card(c)); });
+        });
       });
     })();
   </script>

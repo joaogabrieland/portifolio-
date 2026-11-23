@@ -92,7 +92,11 @@
     "drive_id": "1gg4QdID5E7cSCOdbL-2Bxt1U-G3Q4o5b",
     "thumb": "videos/reel-namorados-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -108,7 +112,11 @@
     "drive_id": "1ZXescpy0BkcqhsBiFpUllE5z9_V21pwG",
     "thumb": "videos/reel-06-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-evento"
     ]
   },
   {
@@ -124,7 +132,11 @@
     "drive_id": "1RgPEjxSXwJDCybD8fZxtGC8WwRfKa9l8",
     "thumb": "videos/reel-klir-nelson-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -140,7 +152,11 @@
     "drive_id": "1Jiri4bSzybr3lYHfCXGG0tvftHOVixA5",
     "thumb": "videos/reel-alteracao-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -156,7 +172,11 @@
     "drive_id": "1Bo755OW6FGscCHpqojmgjqkdczIUhezL",
     "thumb": "videos/conteudo-marcio-valeria-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "tese-collab"
     ]
   },
   {
@@ -172,7 +192,11 @@
     "drive_id": "1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd",
     "thumb": "https://drive.google.com/thumbnail?id=1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd&sz=w800",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "tese-fundador"
     ]
   },
   {
@@ -188,7 +212,11 @@
     "drive_id": "1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI",
     "thumb": "https://drive.google.com/thumbnail?id=1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI&sz=w800",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "arq-autoridade"
     ]
   },
   {
@@ -204,7 +232,11 @@
     "drive_id": "13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD",
     "thumb": "https://drive.google.com/thumbnail?id=13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD&sz=w800",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "arq-visao"
     ]
   },
   {
@@ -220,7 +252,11 @@
     "drive_id": "14efaHxfa-J8gdqf_fDxu2g6bryaBuMUG",
     "thumb": "videos/reel-klir-oficial-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -236,7 +272,11 @@
     "drive_id": "1H0ZTEkJYxiQgH28al_2EfHllnUDVtOf_",
     "thumb": "videos/ads-vertical-02-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -268,7 +308,11 @@
     "drive_id": "10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc",
     "thumb": "https://drive.google.com/thumbnail?id=10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc&sz=w800",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "dist-reel"
     ]
   },
   {
@@ -284,7 +328,11 @@
     "drive_id": "1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19",
     "thumb": "https://drive.google.com/thumbnail?id=1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19&sz=w800",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "dist-ads"
     ]
   },
   {
@@ -332,7 +380,11 @@
     "drive_id": "1o32QsE5K83yfa6Cu1XDaSnQ16Qx7GqNa",
     "thumb": "videos/institucional-roteiro-02-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "tese-empresa"
     ]
   },
   {
@@ -364,7 +416,11 @@
     "drive_id": "1lNfCmV55qqrSqcU_RChTTUEuAHi6shAp",
     "thumb": "videos/institucional-roteiro-04-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "portfolio"
     ]
   },
   {
@@ -380,23 +436,70 @@
     "drive_id": "10zYELqwvajtO7mIwtQjjDlf32h3M3XT5",
     "thumb": "videos/institucional-roteiro-05-thumb.jpg",
     "paginas": [
-      "audiovisual"
+      "audiovisual",
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "arq-conexao"
     ]
   },
   {
-    "id": "lorena-depoimento",
+    "id": "lorena-headline",
     "cliente": "Dra. Lorena Visentainer",
     "empresa": "Instituto Lorena",
     "nicho": "Médicos",
-    "categoria": "Institucional",
-    "tipo": "depoimento",
-    "canal": "empresa",
+    "categoria": "Reels",
+    "tipo": "conteudo",
+    "canal": "fundador",
     "orientacao": "vertical",
-    "titulo": "Depoimento de paciente",
+    "titulo": "Vídeo estratégico com headline",
     "drive_id": "1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x",
     "thumb": "https://drive.google.com/thumbnail?id=1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x&sz=w800",
     "paginas": [
       "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-conteudo",
+      "case-lorena"
+    ]
+  },
+  {
+    "id": "lorena-estrategia",
+    "cliente": "Dra. Lorena Visentainer",
+    "empresa": "Instituto Lorena",
+    "nicho": "Médicos",
+    "categoria": "Reels",
+    "tipo": "conteudo",
+    "canal": "fundador",
+    "orientacao": "vertical",
+    "titulo": "Vídeo estratégico com headline",
+    "drive_id": "1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X",
+    "thumb": "https://drive.google.com/thumbnail?id=1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X&sz=w800",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "case-lorena"
+    ]
+  },
+  {
+    "id": "guto-lofi",
+    "cliente": "Guto Sordi",
+    "empresa": "CF Barracão",
+    "nicho": null,
+    "categoria": "Reels",
+    "tipo": "lofi",
+    "canal": "fundador",
+    "orientacao": "vertical",
+    "titulo": "Lo-fi do fundador",
+    "drive_id": "1KSS0TZwGbUWVju7Z6F-quBwLTgvpnzEo",
+    "thumb": "https://drive.google.com/thumbnail?id=1KSS0TZwGbUWVju7Z6F-quBwLTgvpnzEo&sz=w800",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-lofi",
+      "case-barracao"
     ]
   }
 ]

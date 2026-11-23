@@ -7,7 +7,7 @@
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   function carregar() {
-    return fetch(BASE + "data/cases.json").then(function (r) { return r.json(); });
+    return fetch(BASE + "data/cases.json?v=" + Date.now().toString().slice(0, -5)).then(function (r) { return r.json(); });
   }
 
   function card(c) {
@@ -19,7 +19,7 @@
     b.dataset.id = c.id;
     b.setAttribute("aria-label", "Assistir " + (linha1 ? linha1 + (linha2 ? " — " + linha2 : "") : tags));
     b.innerHTML =
-      '<div class="card-thumb"><img src="' + esc(src(c.thumb)) + '" alt="" loading="lazy" decoding="async">' +
+      '<div class="card-thumb"><img src="' + esc(src(c.thumb)) + '" alt="" loading="lazy" decoding="async" onerror="this.style.visibility=\'hidden\'">' +
       '<span class="card-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>' +
       '<div class="card-meta">' +
       (linha1 ? '<div class="card-title">' + esc(linha1) + "</div>" : "") +
