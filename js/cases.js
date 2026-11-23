@@ -17,10 +17,10 @@
     b.type = "button";
     b.className = "card " + c.orientacao;
     b.dataset.id = c.id;
-    b.setAttribute("aria-label", "Assistir " + (linha1 ? linha1 + (linha2 ? " — " + linha2 : "") : tags));
+    b.setAttribute("aria-label", (c.imagem ? "Ver " : "Assistir ") + (linha1 ? linha1 + (linha2 ? " — " + linha2 : "") : tags));
     b.innerHTML =
       '<div class="card-thumb"><img src="' + esc(src(c.thumb)) + '" alt="" loading="lazy" decoding="async" onerror="this.style.visibility=\'hidden\'">' +
-      '<span class="card-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>' +
+      (c.imagem ? "" : '<span class="card-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>') + "</div>" +
       '<div class="card-meta">' +
       (linha1 ? '<div class="card-title">' + esc(linha1) + "</div>" : "") +
       (linha2 ? '<div class="card-sub">' + esc(linha2) + "</div>" : "") +
@@ -47,8 +47,10 @@
     if (!modal) montarModal();
     ultimoFoco = document.activeElement;
     box.className = "modal-box " + c.orientacao;
-    box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + encodeURIComponent(c.drive_id) +
-      '/preview" allow="autoplay; fullscreen" allowfullscreen title="Vídeo"></iframe>';
+    box.innerHTML = c.imagem
+      ? '<img src="' + esc(src(c.imagem)) + '" alt="' + esc(c.titulo || "") + '">'
+      : '<iframe src="https://drive.google.com/file/d/' + encodeURIComponent(c.drive_id) +
+        '/preview" allow="autoplay; fullscreen" allowfullscreen title="Vídeo"></iframe>';
     titulo.textContent = [c.cliente, c.titulo].filter(Boolean).join(" — ") || c.categoria;
     modal.classList.add("open");
     document.body.style.overflow = "hidden";

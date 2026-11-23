@@ -501,5 +501,26 @@
       "fmt-lofi",
       "case-barracao"
     ]
+  },
+  {
+    "id": "strava-hyrox-post",
+    "cliente": "CF Barracão",
+    "empresa": "CF Barracão",
+    "nicho": null,
+    "categoria": "Post",
+    "tipo": "post-estrategico",
+    "canal": "collab",
+    "orientacao": "retrato",
+    "titulo": "Post estratégico Strava × Hyrox",
+    "drive_id": null,
+    "imagem": "videos/strava-hyrox-post.jpg",
+    "thumb": "videos/strava-hyrox-post.jpg",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-post",
+      "destaque-post"
+    ]
   }
 ]

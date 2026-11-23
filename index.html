@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/site.css?v=3" />
+  <link rel="stylesheet" href="css/site.css?v=4" />
   <style>
     .theme-light { --muted: #77726c; }
     .theme-light .tag { color: #77726c; }
@@ -136,7 +136,9 @@
     .st span { display: block; font-size: .74rem; color: #5e5a55; margin-top: 6px; line-height: 1.4; }
     .destaque { margin-top: 28px; border: 1px solid var(--line-light); padding: 24px 26px; }
     .destaque h4 { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 400; color: #77726c; margin-bottom: 18px; }
-    .destaque .stats-g { grid-template-columns: repeat(5, 1fr); }
+    .destaque-in { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center; }
+    .destaque .stats-g { grid-template-columns: repeat(3, 1fr); row-gap: 22px; }
+    .destaque .card { margin: 0; }
 
     /* compliance */
     .checks { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
@@ -208,6 +210,8 @@
       .hero-img img { aspect-ratio: 4 / 3; }
       .slots-3, .slots-2 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
       .case-insight { grid-template-columns: 1fr; gap: 10px; }
+      .destaque-in { grid-template-columns: 1fr; }
+      .destaque [data-slot] { max-width: 240px; }
       .port-block { padding: 80px var(--gutter); }
       .pb-btn { width: 100%; }
       .duo { grid-template-columns: 1fr; justify-items: center; gap: 6px; }
@@ -378,7 +382,7 @@
       <div class="fmt"><b>Conteúdo com headline</b><p>Headline pesquisada, roteiro e formato: a especialidade explicada por quem faz.</p><div data-slot="fmt-conteudo"></div></div>
       <div class="fmt"><b>Depoimento</b><p>Prova: o resultado contado por quem viveu.</p></div>
       <div class="fmt"><b>Evento</b><p>Vídeo profissional da marca acontecendo.</p><div data-slot="fmt-evento"></div></div>
-      <div class="fmt"><b>Carrossel</b><p>Notícia e assunto do momento. Ex.: Strava × Hyrox.</p></div>
+      <div class="fmt"><b>Post estratégico</b><p>Junta o timing certo de mercado com o nicho do cliente para ter grande aceitação. Ex.: Strava × Hyrox.</p><div data-slot="fmt-post"></div></div>
     </div>
     <div class="repertorio">
       <h3>Repertório completo</h3>
@@ -462,7 +466,7 @@
     <div class="case-head">
       <h2 class="h2">Guto Sordi<small>CF Barracão</small></h2>
       <div>
-        <p class="case-text">Founder-led: o dono grava lo-fi e entra em collab; o box publica Reels, carrossel de notícia e stories.</p>
+        <p class="case-text">Founder-led: o dono grava lo-fi e entra em collab; o box publica Reels, posts estratégicos e stories.</p>
         <p class="quote">O dono vira referência do esporte; o box vira o lugar onde essa referência treina.</p>
       </div>
     </div>
@@ -474,7 +478,9 @@
       <div class="st"><b data-anim="counter" data-to="1" data-suffix=" mil" data-delay="600">1 mil</b><span>cliques no link da bio</span></div>
     </div>
     <div class="destaque">
-      <h4>Destaque · carrossel Strava × Hyrox (collab)</h4>
+      <h4>Destaque · post estratégico Strava × Hyrox (collab)</h4>
+      <div class="destaque-in">
+      <div data-slot="destaque-post"></div>
       <div class="stats-g">
         <div class="st"><b data-anim="counter" data-to="19103">19.103</b><span>visualizações</span></div>
         <div class="st"><b data-anim="counter" data-to="10710" data-delay="150">10.710</b><span>contas alcançadas</span></div>
@@ -482,11 +488,12 @@
         <div class="st"><b class="accent" data-anim="counter" data-to="431" data-delay="450">431</b><span>compartilhamentos (~4%)</span></div>
         <div class="st"><b data-anim="counter" data-to="54" data-delay="600">54</b><span>salvamentos</span></div>
       </div>
+      </div>
     </div>
     <p class="nota">Números dos períodos de contrato (25/ago a 22/nov). Detalhes apresentados na reunião.</p>
     <div class="pecas">
       <div data-slot="case-barracao"></div>
-      <div class="tags"><span>Lo-fi do Guto</span><span>Reels</span><span>Carrossel de notícia</span><span>Collab</span><span>Evento</span></div>
+      <div class="tags"><span>Lo-fi do Guto</span><span>Reels</span><span>Post estratégico</span><span>Collab</span><span>Evento</span></div>
     </div>
   </section>
 
@@ -532,8 +539,8 @@
     <a href="https://instagram.com/andreusssi">Instagram</a>
   </footer>
 
-  <script src="js/animations.js?v=3"></script>
-  <script src="js/cases.js?v=3"></script>
+  <script src="js/animations.js?v=4"></script>
+  <script src="js/cases.js?v=4"></script>
   <script>
     (function () {
       // virar cartao De -> Para com toque
