@@ -208,11 +208,7 @@
     "drive_id": "1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI",
     "thumb": "https://drive.google.com/thumbnail?id=1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI&sz=w800",
     "paginas": [
-      "audiovisual",
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "arq-autoridade"
+      "audiovisual"
     ]
   },
   {
@@ -228,11 +224,7 @@
     "drive_id": "13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD",
     "thumb": "https://drive.google.com/thumbnail?id=13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD&sz=w800",
     "paginas": [
-      "audiovisual",
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "arq-visao"
+      "audiovisual"
     ]
   },
   {
@@ -428,11 +420,7 @@
     "drive_id": "10zYELqwvajtO7mIwtQjjDlf32h3M3XT5",
     "thumb": "videos/institucional-roteiro-05-thumb.jpg",
     "paginas": [
-      "audiovisual",
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "arq-conexao"
+      "audiovisual"
     ]
   },
   {
