@@ -376,11 +376,7 @@
     "drive_id": "1o32QsE5K83yfa6Cu1XDaSnQ16Qx7GqNa",
     "thumb": "videos/institucional-roteiro-02-thumb.jpg",
     "paginas": [
-      "audiovisual",
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "tese-empresa"
+      "audiovisual"
     ]
   },
   {
@@ -440,22 +436,23 @@
     ]
   },
   {
-    "id": "lorena-headline",
+    "id": "lorena-depoimento",
     "cliente": "Dra. Lorena Visentainer",
     "empresa": "Instituto Lorena",
     "nicho": "Médicos",
-    "categoria": "Reels",
-    "tipo": "conteudo",
-    "canal": "fundador",
+    "categoria": "Institucional",
+    "tipo": "depoimento",
+    "canal": "empresa",
     "orientacao": "vertical",
-    "titulo": "Vídeo estratégico com headline",
+    "titulo": "Depoimento de paciente",
     "drive_id": "1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x",
     "thumb": "https://drive.google.com/thumbnail?id=1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x&sz=w800",
     "paginas": [
       "estrategia"
     ],
     "slots_estrategia": [
-      "fmt-conteudo",
+      "tese-empresa",
+      "fmt-depoimento",
       "case-lorena"
     ]
   },
@@ -475,6 +472,7 @@
       "estrategia"
     ],
     "slots_estrategia": [
+      "fmt-conteudo",
       "case-lorena"
     ]
   },
