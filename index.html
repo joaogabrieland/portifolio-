@@ -191,10 +191,10 @@
 
     /* referencia de mercado no topo (Cimed x Adibe); a foto do Joao e a reserva */
     .hero-ref:not([hidden]) ~ .hero-img { display: none; }
-    .ref-fig { position: relative; margin: 0; background: #151515; }
-    .ref-foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; }
-    .ref-logo { position: absolute; left: 14px; bottom: 14px; height: 44px; width: auto; max-width: 60%; padding: 8px 12px; background: #fff; object-fit: contain; }
-    .ref-credito { position: absolute; right: 12px; bottom: 10px; font-size: .56rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.85); text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+    .ref-fig { position: relative; margin: 0; background: #fff; border: 1px solid var(--line-light); }
+    .ref-foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 100%; }
+    .ref-logo { position: absolute; left: 16px; top: 16px; height: 46px; width: auto; max-width: 52%; object-fit: contain; }
+    .ref-credito { position: absolute; left: 16px; bottom: 10px; font-size: .56rem; letter-spacing: .12em; text-transform: uppercase; color: #5e5a55; }
     .ref-credito:empty { display: none; }
     .ref-cap { padding-top: 16px; }
     .ref-tag { display: block; font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; margin-bottom: 8px; }
@@ -271,7 +271,7 @@
         <a class="btn btn-line" href="#portfolio">Ver vídeos</a>
       </div>
     </div>
-    <div class="hero-ref" data-anim="fade-up" data-delay="150" hidden>
+    <div class="hero-ref" data-anim="fade-up" data-delay="150">
       <figure class="ref-fig">
         <img class="ref-foto" src="videos/ref/adibe.jpg" alt="João Adibe, presidente da Cimed" fetchpriority="high" />
         <img class="ref-logo" src="videos/ref/cimed-logo.png" alt="Cimed" />
