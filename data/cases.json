@@ -112,11 +112,7 @@
     "drive_id": "1ZXescpy0BkcqhsBiFpUllE5z9_V21pwG",
     "thumb": "videos/reel-06-thumb.jpg",
     "paginas": [
-      "audiovisual",
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "fmt-evento"
+      "audiovisual"
     ]
   },
   {
@@ -521,6 +517,25 @@
     "slots_estrategia": [
       "fmt-post",
       "destaque-post"
+    ]
+  },
+  {
+    "id": "evento-exemplo",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Evento",
+    "tipo": "evento",
+    "canal": "empresa",
+    "orientacao": "vertical",
+    "titulo": "Evento",
+    "drive_id": "1vOEELzXlkulJjakGKjADfm1DD9mEFHAU",
+    "thumb": "https://drive.google.com/thumbnail?id=1vOEELzXlkulJjakGKjADfm1DD9mEFHAU&sz=w800",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-evento"
     ]
   }
 ]
