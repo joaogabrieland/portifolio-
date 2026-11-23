@@ -1,0 +1,402 @@
+[
+  {
+    "id": "borelli-eurogarden",
+    "cliente": "Gelato Borelli",
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Campanhas",
+    "tipo": "campanha",
+    "canal": null,
+    "orientacao": "horizontal",
+    "titulo": "Campanha Eurogarden",
+    "drive_id": "1tCjOI14OQJuwZig0TDdktAnUlxu-Um8d",
+    "thumb": "videos/borelli-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "hyrox",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Campanhas",
+    "tipo": "campanha",
+    "canal": null,
+    "orientacao": "horizontal",
+    "titulo": "Hyrox",
+    "drive_id": "1-mbvmHXgZazHb2at6AhdzfLbXxIwxgq3",
+    "thumb": "https://drive.google.com/thumbnail?id=1-mbvmHXgZazHb2at6AhdzfLbXxIwxgq3&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "campanha-02",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Campanhas",
+    "tipo": "campanha",
+    "canal": null,
+    "orientacao": "horizontal",
+    "titulo": null,
+    "drive_id": "1QQy9B3OfKFZ7oPwOQA2bq4eqOGltYHjb",
+    "thumb": "videos/campanha-02-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "campanha-luis",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Campanhas",
+    "tipo": "campanha",
+    "canal": null,
+    "orientacao": "horizontal",
+    "titulo": null,
+    "drive_id": "1L4nTod-m734yAbddA0Gr9Fn9G7_EwKS9",
+    "thumb": "videos/campanha-luis-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "campanha-versao-final",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Campanhas",
+    "tipo": "campanha",
+    "canal": null,
+    "orientacao": "horizontal",
+    "titulo": null,
+    "drive_id": "12AwuZDz2o1tHV3sz_P4GY9UGBa_5YyBx",
+    "thumb": "https://drive.google.com/thumbnail?id=12AwuZDz2o1tHV3sz_P4GY9UGBa_5YyBx&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "natural-one-namorados",
+    "cliente": "Natural One",
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Reels",
+    "tipo": "reels",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Dia dos Namorados",
+    "drive_id": "1gg4QdID5E7cSCOdbL-2Bxt1U-G3Q4o5b",
+    "thumb": "videos/reel-namorados-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "open-day",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Reels",
+    "tipo": "reels",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Open Day",
+    "drive_id": "1ZXescpy0BkcqhsBiFpUllE5z9_V21pwG",
+    "thumb": "videos/reel-06-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "klir-nelson",
+    "cliente": "Klir",
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Reels",
+    "tipo": "reels",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Nelson",
+    "drive_id": "1RgPEjxSXwJDCybD8fZxtGC8WwRfKa9l8",
+    "thumb": "videos/reel-klir-nelson-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "reel-alteracao",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Reels",
+    "tipo": "reels",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1Jiri4bSzybr3lYHfCXGG0tvftHOVixA5",
+    "thumb": "videos/reel-alteracao-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "marcio-valeria-maes",
+    "cliente": "Dr. Márcio & Valéria",
+    "empresa": null,
+    "nicho": "Médicos",
+    "categoria": "Reels",
+    "tipo": "reels",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Dia das Mães",
+    "drive_id": "1Bo755OW6FGscCHpqojmgjqkdczIUhezL",
+    "thumb": "videos/conteudo-marcio-valeria-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "octavio-caixa-pergunta",
+    "cliente": "Dr. Octavio",
+    "empresa": null,
+    "nicho": "Médicos",
+    "categoria": "Reels",
+    "tipo": "conteudo",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Caixa de pergunta",
+    "drive_id": "1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd",
+    "thumb": "https://drive.google.com/thumbnail?id=1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "petruco-psoriase",
+    "cliente": "Dr. Marcus Petruco",
+    "empresa": null,
+    "nicho": "Médicos",
+    "categoria": "Reels",
+    "tipo": "conteudo",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Psoríase",
+    "drive_id": "1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI",
+    "thumb": "https://drive.google.com/thumbnail?id=1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "marcio-moreira-lipo",
+    "cliente": "Dr. Marcio Moreira",
+    "empresa": null,
+    "nicho": "Médicos",
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Lipoescultura MM + Glúteo",
+    "drive_id": "13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD",
+    "thumb": "https://drive.google.com/thumbnail?id=13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "klir-oficial",
+    "cliente": "Klir",
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": "Vídeo oficial",
+    "drive_id": "14efaHxfa-J8gdqf_fDxu2g6bryaBuMUG",
+    "thumb": "videos/reel-klir-oficial-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "ads-vertical-02",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1H0ZTEkJYxiQgH28al_2EfHllnUDVtOf_",
+    "thumb": "videos/ads-vertical-02-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "ads-corrigido-01",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1bxBsVyX6NAPaelLlok4BjTP8lDxr9_Xs",
+    "thumb": "videos/conteudo-corrigido-01-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "ads-criativo-02",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc",
+    "thumb": "https://drive.google.com/thumbnail?id=10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "ads-03",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19",
+    "thumb": "https://drive.google.com/thumbnail?id=1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "ads-roteiro-01",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Ads",
+    "tipo": "ads",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1W2OkNV0iAV0Ph_XgfU98llqun21TjmxH",
+    "thumb": "https://drive.google.com/thumbnail?id=1W2OkNV0iAV0Ph_XgfU98llqun21TjmxH&sz=w800",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "institucional-01",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Institucional",
+    "tipo": "institucional",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1IoMZYXUWHUf0Ve4Xq0vK279El4yR0AoZ",
+    "thumb": "videos/institucional-roteiro-01-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "institucional-02",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Institucional",
+    "tipo": "institucional",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1o32QsE5K83yfa6Cu1XDaSnQ16Qx7GqNa",
+    "thumb": "videos/institucional-roteiro-02-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "institucional-03",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Institucional",
+    "tipo": "institucional",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1UmPW2-dydaf9fpTGUgWMeHEAQlnbXCE5",
+    "thumb": "videos/conteudo-roteiro-03-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "institucional-04",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Institucional",
+    "tipo": "institucional",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "1lNfCmV55qqrSqcU_RChTTUEuAHi6shAp",
+    "thumb": "videos/institucional-roteiro-04-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "institucional-05",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Institucional",
+    "tipo": "institucional",
+    "canal": null,
+    "orientacao": "vertical",
+    "titulo": null,
+    "drive_id": "10zYELqwvajtO7mIwtQjjDlf32h3M3XT5",
+    "thumb": "videos/institucional-roteiro-05-thumb.jpg",
+    "paginas": [
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "lorena-depoimento",
+    "cliente": "Dra. Lorena Visentainer",
+    "empresa": "Instituto Lorena",
+    "nicho": "Médicos",
+    "categoria": "Institucional",
+    "tipo": "depoimento",
+    "canal": "empresa",
+    "orientacao": "vertical",
+    "titulo": "Depoimento de paciente",
+    "drive_id": "1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x",
+    "thumb": "https://drive.google.com/thumbnail?id=1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x&sz=w800",
+    "paginas": [
+      "estrategia"
+    ]
+  }
+]
