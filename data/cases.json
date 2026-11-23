@@ -506,25 +506,6 @@
     ]
   },
   {
-    "id": "evento-exemplo",
-    "cliente": null,
-    "empresa": null,
-    "nicho": null,
-    "categoria": "Evento",
-    "tipo": "evento",
-    "canal": "empresa",
-    "orientacao": "vertical",
-    "titulo": "Evento",
-    "drive_id": "1vOEELzXlkulJjakGKjADfm1DD9mEFHAU",
-    "thumb": "https://drive.google.com/thumbnail?id=1vOEELzXlkulJjakGKjADfm1DD9mEFHAU&sz=w800",
-    "paginas": [
-      "estrategia"
-    ],
-    "slots_estrategia": [
-      "fmt-evento"
-    ]
-  },
-  {
     "id": "lorena-lofi-01",
     "cliente": "Dra. Lorena Visentainer",
     "empresa": "Instituto Lorena",
@@ -544,6 +525,25 @@
       "tese-fundador",
       "fmt-lofi",
       "case-lorena"
+    ]
+  },
+  {
+    "id": "after-movie",
+    "cliente": null,
+    "empresa": null,
+    "nicho": null,
+    "categoria": "Evento",
+    "tipo": "evento",
+    "canal": "empresa",
+    "orientacao": "vertical",
+    "titulo": "After movie",
+    "drive_id": "1y2TlnXmQc5xmGZtMbJmCwdfEabWi6m4p",
+    "thumb": "videos/after-movie-thumb.jpg",
+    "paginas": [
+      "estrategia"
+    ],
+    "slots_estrategia": [
+      "fmt-evento"
     ]
   }
 ]
