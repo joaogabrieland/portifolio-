@@ -26,7 +26,7 @@
     "orientacao": "horizontal",
     "titulo": "Hyrox",
     "drive_id": "1-mbvmHXgZazHb2at6AhdzfLbXxIwxgq3",
-    "thumb": "https://drive.google.com/thumbnail?id=1-mbvmHXgZazHb2at6AhdzfLbXxIwxgq3&sz=w800",
+    "thumb": "videos/thumbs/hyrox.jpg",
     "paginas": [
       "audiovisual"
     ]
@@ -74,7 +74,7 @@
     "orientacao": "horizontal",
     "titulo": null,
     "drive_id": "12AwuZDz2o1tHV3sz_P4GY9UGBa_5YyBx",
-    "thumb": "https://drive.google.com/thumbnail?id=12AwuZDz2o1tHV3sz_P4GY9UGBa_5YyBx&sz=w800",
+    "thumb": "videos/thumbs/campanha-versao-final.jpg",
     "paginas": [
       "audiovisual"
     ]
@@ -186,7 +186,7 @@
     "orientacao": "vertical",
     "titulo": "Caixa de pergunta",
     "drive_id": "1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd",
-    "thumb": "https://drive.google.com/thumbnail?id=1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd&sz=w800",
+    "thumb": "videos/thumbs/octavio-caixa-pergunta.jpg",
     "paginas": [
       "audiovisual",
       "estrategia"
@@ -206,7 +206,7 @@
     "orientacao": "vertical",
     "titulo": "Psoríase",
     "drive_id": "1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI",
-    "thumb": "https://drive.google.com/thumbnail?id=1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI&sz=w800",
+    "thumb": "videos/thumbs/petruco-psoriase.jpg",
     "paginas": [
       "audiovisual"
     ]
@@ -222,7 +222,7 @@
     "orientacao": "vertical",
     "titulo": "Lipoescultura MM + Glúteo",
     "drive_id": "13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD",
-    "thumb": "https://drive.google.com/thumbnail?id=13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD&sz=w800",
+    "thumb": "videos/thumbs/marcio-moreira-lipo.jpg",
     "paginas": [
       "audiovisual"
     ]
@@ -294,7 +294,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc",
-    "thumb": "https://drive.google.com/thumbnail?id=10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc&sz=w800",
+    "thumb": "videos/thumbs/ads-criativo-02.jpg",
     "paginas": [
       "audiovisual",
       "estrategia"
@@ -314,7 +314,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19",
-    "thumb": "https://drive.google.com/thumbnail?id=1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19&sz=w800",
+    "thumb": "videos/thumbs/ads-03.jpg",
     "paginas": [
       "audiovisual",
       "estrategia"
@@ -334,7 +334,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1W2OkNV0iAV0Ph_XgfU98llqun21TjmxH",
-    "thumb": "https://drive.google.com/thumbnail?id=1W2OkNV0iAV0Ph_XgfU98llqun21TjmxH&sz=w800",
+    "thumb": "videos/thumbs/ads-roteiro-01.jpg",
     "paginas": [
       "audiovisual"
     ]
@@ -434,7 +434,7 @@
     "orientacao": "vertical",
     "titulo": "Depoimento de paciente",
     "drive_id": "1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x",
-    "thumb": "https://drive.google.com/thumbnail?id=1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x&sz=w800",
+    "thumb": "videos/thumbs/lorena-depoimento.jpg",
     "paginas": [
       "estrategia"
     ],
@@ -456,13 +456,12 @@
     "titulo": "Vídeo estratégico com headline",
     "drive_id": "1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X",
     "thumb": "https://drive.google.com/thumbnail?id=1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X&sz=w800",
-    "paginas": [
-      "estrategia"
-    ],
-    "slots_estrategia": [
+    "paginas": [],
+    "slots_pendentes": [
       "fmt-conteudo",
       "case-lorena"
-    ]
+    ],
+    "nota": "Compartilhamento restrito no Drive: volta para fmt-conteudo e case-lorena quando ficar publico."
   },
   {
     "id": "guto-lofi",
