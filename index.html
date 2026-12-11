@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/site.css?v=5" />
+  <link rel="stylesheet" href="css/site.css?v=6" />
   <style>
     .theme-light { --muted: #77726c; }
     .theme-light .tag { color: #77726c; }
@@ -87,12 +87,25 @@
     .arq-note { margin-top: 22px; font-size: .86rem; color: #5e5a55; line-height: 1.6; }
 
     /* formatos */
-    .formatos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 40px; align-items: start; }
-    .fmt { border-top: 1.5px solid #121212; padding-top: 16px; }
-    .fmt b { display: block; font-size: 1.05rem; font-weight: 500; margin-bottom: 6px; }
-    .fmt p { font-size: .8rem; color: #5e5a55; line-height: 1.5; margin-bottom: 14px; }
-    .fmt .card { max-width: 180px; }
-    .fmt .card-title { color: #121212; }
+    .fmt-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; }
+    .fmt-tab { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; padding: 9px 14px; border: 1px solid var(--line-light); color: #5e5a55; transition: background .2s, color .2s, border-color .2s; }
+    .fmt-tab:hover { border-color: #121212; color: #121212; }
+    .fmt-tab[aria-selected="true"] { background: #121212; border-color: #121212; color: var(--paper); }
+    .fmt-tab sup { font-size: .55rem; margin-left: 4px; opacity: .6; }
+    .fmt-painel { display: grid; grid-template-columns: minmax(220px, 280px) 1fr; gap: 36px; margin-top: 28px; padding-top: 24px; border-top: 1.5px solid #121212; align-items: start; }
+    .fmt-num { display: block; font-size: .64rem; letter-spacing: .16em; color: #77726c; margin-bottom: 10px; }
+    .fmt-info b { display: block; font-size: 1.6rem; font-weight: 300; letter-spacing: -.01em; margin-bottom: 10px; }
+    .fmt-info p { font-size: .88rem; color: #5e5a55; line-height: 1.6; margin-bottom: 14px; }
+    .fmt-info small { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; }
+    .fmt-trilho-wrap { position: relative; min-width: 0; }
+    .fmt-trilho-wrap::after { content: ""; position: absolute; top: 0; right: 0; bottom: 10px; width: 48px; pointer-events: none; background: linear-gradient(90deg, rgba(239,236,230,0), var(--paper)); }
+    .fmt-trilho { --h: 340px; display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 10px; scrollbar-width: thin; }
+    .fmt-trilho .card { flex: 0 0 auto; width: calc(var(--h) * 9 / 16); margin: 0; scroll-snap-align: start; }
+    .fmt-trilho .card.horizontal { width: calc(var(--h) * 16 / 9); }
+    .fmt-trilho .card.retrato { width: calc(var(--h) * 4 / 5); }
+    .fmt-trilho .card-title { color: #121212; }
+    .fmt-trilho.troca { animation: fmtIn .35s var(--ease) both; }
+    @keyframes fmtIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
     .repertorio { margin-top: 48px; }
     .repertorio h3 { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 400; color: #77726c; margin-bottom: 14px; }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -168,8 +181,6 @@
     .slots { display: flex; flex-wrap: wrap; gap: 16px 20px; margin-top: 44px; }
     .slot [data-slot] { display: flex; gap: 10px; }
     .slot .card { width: 200px; margin: 0; }
-    .fmt [data-slot] { display: flex; gap: 8px; }
-    .fmt [data-slot] .card { flex: 1 1 0; min-width: 0; }
     .slot small { display: block; font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: #77726c; margin-bottom: 10px; }
     .theme-light .card-title { color: #121212; }
     .insight .num small { font-size: .3em; letter-spacing: 0; color: #121212; vertical-align: middle; }
@@ -215,7 +226,8 @@
       .metodo li::before { top: 4px; left: -30px; }
       .metodo li:nth-child(even)::before { display: none; }
       .flips { grid-template-columns: repeat(2, 1fr); }
-      .formatos { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+      .fmt-painel { grid-template-columns: 1fr; gap: 18px; }
+      .fmt-trilho { --h: 300px; margin-right: calc(var(--gutter) * -1); }
       .stats-g, .destaque .stats-g { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
       .results { grid-template-columns: 1fr; }
       .checks { grid-template-columns: 1fr; }
@@ -405,12 +417,10 @@
   <section class="section wrap">
     <span class="tag">[06] Formatos</span>
     <h2 class="h2">Cada formato tem um papel.</h2>
-    <div class="formatos" id="formatos" data-anim="stagger">
-      <div class="fmt"><b>Lo-fi</b><p>Gravado pelo próprio fundador. Gera confiança na pessoa.</p><div data-slot="fmt-lofi"></div></div>
-      <div class="fmt"><b>Conteúdo com headline</b><p>Headline pesquisada, roteiro e formato: a especialidade explicada por quem faz.</p><div data-slot="fmt-conteudo"></div></div>
-      <div class="fmt"><b>Depoimento</b><p>Prova: o resultado contado por quem viveu.</p><div data-slot="fmt-depoimento"></div></div>
-      <div class="fmt"><b>Evento</b><p>Vídeo profissional da marca acontecendo.</p><div data-slot="fmt-evento"></div></div>
-      <div class="fmt"><b>Post estratégico</b><p>Junta o timing certo de mercado com o nicho do cliente para ter grande aceitação. Ex.: Strava × Hyrox.</p><div data-slot="fmt-post"></div></div>
+    <div class="fmt-tabs" id="fmt-tabs" role="tablist" aria-label="Formatos"></div>
+    <div class="fmt-painel" id="fmt-painel" role="tabpanel" data-anim="fade-up">
+      <div class="fmt-info"><span class="fmt-num" id="fmt-num"></span><b id="fmt-nome"></b><p id="fmt-desc"></p><small id="fmt-qtd"></small></div>
+      <div class="fmt-trilho-wrap"><div class="fmt-trilho" id="fmt-trilho"></div></div>
     </div>
     <div class="repertorio">
       <h3>Repertório completo</h3>
@@ -568,14 +578,64 @@
   </footer>
 
   <script src="js/animations.js?v=5"></script>
-  <script src="js/cases.js?v=5"></script>
+  <script src="js/cases.js?v=8"></script>
   <script>
     (function () {
       // virar cartao De -> Para com toque
       document.querySelectorAll(".flip").forEach(function (f) {
         f.addEventListener("click", function () { f.classList.toggle("flipped"); });
       });
+      // Formatos: abas + trilho. As pecas entram pelo "tipo" do cases.json (formato sem peca nao aparece).
+      var FORMATOS = [
+        { nome: "Lo-fi", tipos: ["lofi"], desc: "Gravado pelo próprio fundador. Gera confiança na pessoa." },
+        { nome: "Conteúdo com headline", tipos: ["conteudo"], desc: "Headline pesquisada, roteiro e formato: a especialidade explicada por quem faz." },
+        { nome: "Depoimento", tipos: ["depoimento"], desc: "Prova: o resultado contado por quem viveu." },
+        { nome: "Evento", tipos: ["evento"], ids: ["open-day"], desc: "Vídeo profissional da marca acontecendo." },
+        { nome: "Post estratégico", tipos: ["post-estrategico"], desc: "Junta o timing certo de mercado com o nicho do cliente para ter grande aceitação. Ex.: Strava × Hyrox." },
+        { nome: "Reels", tipos: ["reels"], excluir: ["open-day"], desc: "Conteúdo no ritmo da plataforma: gancho nos primeiros segundos e a marca dentro da história." },
+        { nome: "Ads", tipos: ["ads"], desc: "Criativo feito para tráfego pago: gancho, prova e chamada em poucos segundos." }
+      ];
+      function montarFormatos(lista) {
+        var tabs = document.getElementById("fmt-tabs"), trilho = document.getElementById("fmt-trilho");
+        if (!tabs) return;
+        var grupos = FORMATOS.map(function (f) {
+          return { f: f, pecas: lista.filter(function (c) {
+            if ((f.excluir || []).indexOf(c.id) >= 0) return false;
+            return f.tipos.indexOf(c.tipo) >= 0 || (f.ids || []).indexOf(c.id) >= 0;
+          }) };
+        }).filter(function (g) { return g.pecas.length; });
+        function mostrar(i) {
+          var g = grupos[i];
+          tabs.querySelectorAll(".fmt-tab").forEach(function (b, k) {
+            b.setAttribute("aria-selected", k === i ? "true" : "false");
+            b.tabIndex = k === i ? 0 : -1;
+          });
+          document.getElementById("fmt-num").textContent = (i + 1 < 10 ? "0" : "") + (i + 1) + " / " + (grupos.length < 10 ? "0" : "") + grupos.length;
+          document.getElementById("fmt-nome").textContent = g.f.nome;
+          document.getElementById("fmt-desc").textContent = g.f.desc;
+          document.getElementById("fmt-qtd").textContent = g.pecas.length + (g.pecas.length > 1 ? " peças" : " peça");
+          trilho.innerHTML = "";
+          trilho.classList.remove("troca"); void trilho.offsetWidth; trilho.classList.add("troca");
+          g.pecas.forEach(function (c) { trilho.appendChild(Cases.card(c)); });
+          trilho.scrollLeft = 0;
+        }
+        grupos.forEach(function (g, i) {
+          var b = document.createElement("button");
+          b.type = "button"; b.className = "fmt-tab"; b.setAttribute("role", "tab");
+          b.innerHTML = g.f.nome + "<sup>" + g.pecas.length + "</sup>";
+          b.addEventListener("click", function () { mostrar(i); });
+          b.addEventListener("keydown", function (e) {
+            var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+            if (!n) return;
+            var j = (i + n + grupos.length) % grupos.length;
+            mostrar(j); tabs.children[j].focus();
+          });
+          tabs.appendChild(b);
+        });
+        if (grupos.length) mostrar(0);
+      }
       Cases.carregar().then(function (lista) {
+        montarFormatos(lista);
         document.querySelectorAll("[data-slot]").forEach(function (alvo) {
           lista.filter(function (c) { return (c.slots_estrategia || []).indexOf(alvo.dataset.slot) >= 0; })
                .forEach(function (c) { alvo.appendChild(Cases.card(c)); });

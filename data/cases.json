@@ -10,6 +10,7 @@
     "orientacao": "horizontal",
     "titulo": "Campanha Eurogarden",
     "drive_id": "1tCjOI14OQJuwZig0TDdktAnUlxu-Um8d",
+    "stream": "cf9fc19f-f48f-4e17-a084-bb382475fe53",
     "thumb": "videos/borelli-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -26,6 +27,7 @@
     "orientacao": "horizontal",
     "titulo": "Hyrox",
     "drive_id": "1-mbvmHXgZazHb2at6AhdzfLbXxIwxgq3",
+    "stream": "c365966c-9730-4f92-ad97-9dbe0f96f181",
     "thumb": "videos/thumbs/hyrox.jpg",
     "paginas": [
       "audiovisual"
@@ -42,6 +44,7 @@
     "orientacao": "horizontal",
     "titulo": null,
     "drive_id": "1QQy9B3OfKFZ7oPwOQA2bq4eqOGltYHjb",
+    "stream": "1c42c897-159f-4bd5-9016-a1811a73aec4",
     "thumb": "videos/campanha-02-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -58,6 +61,7 @@
     "orientacao": "horizontal",
     "titulo": null,
     "drive_id": "1L4nTod-m734yAbddA0Gr9Fn9G7_EwKS9",
+    "stream": "6a75d1c7-2dc7-4063-86f7-3989cca82bd9",
     "thumb": "videos/campanha-luis-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -74,6 +78,7 @@
     "orientacao": "horizontal",
     "titulo": null,
     "drive_id": "12AwuZDz2o1tHV3sz_P4GY9UGBa_5YyBx",
+    "stream": "7e8fb757-fde9-423f-9425-eb7ea6e7471d",
     "thumb": "videos/thumbs/campanha-versao-final.jpg",
     "paginas": [
       "audiovisual"
@@ -90,6 +95,7 @@
     "orientacao": "vertical",
     "titulo": "Dia dos Namorados",
     "drive_id": "1gg4QdID5E7cSCOdbL-2Bxt1U-G3Q4o5b",
+    "stream": "b7320323-7860-428e-bd11-8a8c7c4f1381",
     "thumb": "videos/reel-namorados-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -110,6 +116,7 @@
     "orientacao": "vertical",
     "titulo": "Open Day",
     "drive_id": "1ZXescpy0BkcqhsBiFpUllE5z9_V21pwG",
+    "stream": "ae6e1b34-2cd3-41b2-8518-f9e537767d8b",
     "thumb": "videos/reel-06-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -126,6 +133,7 @@
     "orientacao": "vertical",
     "titulo": "Nelson",
     "drive_id": "1RgPEjxSXwJDCybD8fZxtGC8WwRfKa9l8",
+    "stream": "e21b750b-82ec-495c-95db-0e3f4818649a",
     "thumb": "videos/reel-klir-nelson-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -146,6 +154,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1Jiri4bSzybr3lYHfCXGG0tvftHOVixA5",
+    "stream": "8bc5fc03-3567-4d0d-b9fb-35b36dd09168",
     "thumb": "videos/reel-alteracao-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -166,6 +175,7 @@
     "orientacao": "vertical",
     "titulo": "Dia das Mães",
     "drive_id": "1Bo755OW6FGscCHpqojmgjqkdczIUhezL",
+    "stream": "756ec60e-a862-4904-9a71-cf1260499703",
     "thumb": "videos/conteudo-marcio-valeria-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -186,6 +196,7 @@
     "orientacao": "vertical",
     "titulo": "Caixa de pergunta",
     "drive_id": "1cYd5zbIYjKIUtT68G8hlaDpPlNW9CRgd",
+    "stream": "7e75831d-6da8-494c-b006-9759454bfec2",
     "thumb": "videos/thumbs/octavio-caixa-pergunta.jpg",
     "paginas": [
       "audiovisual",
@@ -206,6 +217,7 @@
     "orientacao": "vertical",
     "titulo": "Psoríase",
     "drive_id": "1qwxdtyX1mEd2XXenPEJkRTz_-DbvhoUI",
+    "stream": "d45735f0-41b5-4aae-a882-fee7bae82fc8",
     "thumb": "videos/thumbs/petruco-psoriase.jpg",
     "paginas": [
       "audiovisual"
@@ -222,6 +234,7 @@
     "orientacao": "vertical",
     "titulo": "Lipoescultura MM + Glúteo",
     "drive_id": "13c-9gwL5hT3vtfQiS6G3tneWgf_tIdqD",
+    "stream": "d72c82ea-b9c2-45f1-adb0-e25a33e64b5a",
     "thumb": "videos/thumbs/marcio-moreira-lipo.jpg",
     "paginas": [
       "audiovisual"
@@ -238,6 +251,7 @@
     "orientacao": "vertical",
     "titulo": "Vídeo oficial",
     "drive_id": "14efaHxfa-J8gdqf_fDxu2g6bryaBuMUG",
+    "stream": "4e7d3a03-0bfb-4534-af1b-ed804b1bc35c",
     "thumb": "videos/reel-klir-oficial-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -258,6 +272,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1H0ZTEkJYxiQgH28al_2EfHllnUDVtOf_",
+    "stream": "90e58860-3558-4cb8-a845-6c159c503f06",
     "thumb": "videos/ads-vertical-02-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -278,6 +293,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1bxBsVyX6NAPaelLlok4BjTP8lDxr9_Xs",
+    "stream": "39978f87-563d-4d2e-9366-de7505e7b666",
     "thumb": "videos/conteudo-corrigido-01-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -294,6 +310,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "10VDpmH9WVUw3vG2TaFAboNpRqx3N1Noc",
+    "stream": "2583bbe0-98d7-492b-82d2-4f1dca2c806a",
     "thumb": "videos/thumbs/ads-criativo-02.jpg",
     "paginas": [
       "audiovisual",
@@ -314,6 +331,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1KJbT-C9UeVQoPgr35ANCrl6AQ70QIq19",
+    "stream": "3327cea2-4c56-4e64-aff7-5f564382a9e7",
     "thumb": "videos/thumbs/ads-03.jpg",
     "paginas": [
       "audiovisual",
@@ -334,6 +352,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1W2OkNV0iAV0Ph_XgfU98llqun21TjmxH",
+    "stream": "f9889b77-dbdc-44e3-8e2f-10729d1d8388",
     "thumb": "videos/thumbs/ads-roteiro-01.jpg",
     "paginas": [
       "audiovisual"
@@ -350,6 +369,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1IoMZYXUWHUf0Ve4Xq0vK279El4yR0AoZ",
+    "stream": "8663b3da-9282-48e7-bbb0-1b343a131a3d",
     "thumb": "videos/institucional-roteiro-01-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -366,6 +386,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1o32QsE5K83yfa6Cu1XDaSnQ16Qx7GqNa",
+    "stream": "e85e2d88-0ef4-4724-b588-efc2ffc2b072",
     "thumb": "videos/institucional-roteiro-02-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -382,6 +403,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1UmPW2-dydaf9fpTGUgWMeHEAQlnbXCE5",
+    "stream": "8bc588b3-9cb7-467d-ac55-f91af39c2c61",
     "thumb": "videos/conteudo-roteiro-03-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -398,6 +420,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "1lNfCmV55qqrSqcU_RChTTUEuAHi6shAp",
+    "stream": "61fbaaf7-3304-48f5-8416-8f042a96b532",
     "thumb": "videos/institucional-roteiro-04-thumb.jpg",
     "paginas": [
       "audiovisual",
@@ -418,6 +441,7 @@
     "orientacao": "vertical",
     "titulo": null,
     "drive_id": "10zYELqwvajtO7mIwtQjjDlf32h3M3XT5",
+    "stream": "3b34a204-0712-4cfe-a7e4-df01dc1b0b09",
     "thumb": "videos/institucional-roteiro-05-thumb.jpg",
     "paginas": [
       "audiovisual"
@@ -434,6 +458,7 @@
     "orientacao": "vertical",
     "titulo": "Depoimento de paciente",
     "drive_id": "1nYHpqDZhgK7Yyn3mjaD3RrbHLOfHX82x",
+    "stream": "bc0aee75-adf9-420d-88e9-4ba013c9545f",
     "thumb": "videos/thumbs/lorena-depoimento.jpg",
     "paginas": [
       "estrategia"
@@ -455,6 +480,7 @@
     "orientacao": "vertical",
     "titulo": "Vídeo estratégico com headline",
     "drive_id": "1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X",
+    "stream": null,
     "thumb": "https://drive.google.com/thumbnail?id=1vE4KNzZxffz4vsA4SFCvDUnWDxH3bU1X&sz=w800",
     "paginas": [],
     "slots_pendentes": [
@@ -474,6 +500,7 @@
     "orientacao": "vertical",
     "titulo": "Lo-fi do fundador",
     "drive_id": "1KSS0TZwGbUWVju7Z6F-quBwLTgvpnzEo",
+    "stream": "bad8c93c-76b0-48e2-b8a0-0d39442467d0",
     "thumb": "videos/guto-lofi-thumb.jpg",
     "paginas": [
       "estrategia"
@@ -494,6 +521,7 @@
     "orientacao": "retrato",
     "titulo": "Post estratégico Strava × Hyrox",
     "drive_id": null,
+    "stream": null,
     "imagem": "videos/strava-hyrox-post.jpg",
     "thumb": "videos/strava-hyrox-post.jpg",
     "paginas": [
@@ -515,6 +543,7 @@
     "orientacao": "vertical",
     "titulo": "Lo-fi · micropigmentação",
     "drive_id": null,
+    "stream": null,
     "video": "videos/web/lorena-lofi-01.mp4",
     "thumb": "videos/lorena-lofi-01-thumb.jpg",
     "paginas": [
@@ -537,6 +566,7 @@
     "orientacao": "vertical",
     "titulo": "After movie",
     "drive_id": "1y2TlnXmQc5xmGZtMbJmCwdfEabWi6m4p",
+    "stream": "85b69c97-ac63-4556-8e39-1116c1f2e3bb",
     "thumb": "videos/after-movie-thumb.jpg",
     "paginas": [
       "estrategia"
